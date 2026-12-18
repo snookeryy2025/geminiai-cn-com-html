@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gemini 模型对比与选型-Pro、Flash 及多模态模型 | Gemini 中文指南</title>
-    <meta name="twitter:description" content="Gemini 中文指南模型目录，介绍 Google Gemini Pro、Flash、Flash-Lite、Nano Banana、Live 与 Embedding 的功能差异，提供参数对比、API 型号、版本状态和选型建议，帮助读者按科研、编程、图片与语音任务了解 Gemini 模型。">
-    <meta name="twitter:title" content="Gemini 模型对比与选型-Pro、Flash 及多模态模型 | Gemini 中文指南">
+    <title>Gemini 4 模型对比与选型 | Hydrogen、Neon、Carbon、Argon</title>
+    <meta name="twitter:description" content="对比 Gemini 4 Hydrogen、Neon、Carbon、Argon 的用途和模型标识，按任务查找 Nano Banana 3、Gemini Live 1、Live Duplex 1、Transcribe 和 Decision 2。附 Google 官方发布说明、3.x 参数与迁移建议。">
+    <meta name="twitter:title" content="Gemini 4 模型对比与选型 | Hydrogen、Neon、Carbon、Argon">
     <meta property="og:locale" content="zh_CN">
     <meta property="og:site_name" content="Gemini 中文指南">
     <meta name="keywords" content="Gemini 模型对比,Google Gemini Pro,Gemini Flash,Gemini 模型选择,Gemini API,Nano Banana,Gemini Live,Gemini 中文指南">
-    <meta name="description" content="Gemini 中文指南模型目录，介绍 Google Gemini Pro、Flash、Flash-Lite、Nano Banana、Live 与 Embedding 的功能差异，提供参数对比、API 型号、版本状态和选型建议，帮助读者按科研、编程、图片与语音任务了解 Gemini 模型。">
+    <meta name="description" content="对比 Gemini 4 Hydrogen、Neon、Carbon、Argon 的用途和模型标识，按任务查找 Nano Banana 3、Gemini Live 1、Live Duplex 1、Transcribe 和 Decision 2。附 Google 官方发布说明、3.x 参数与迁移建议。">
     <meta name="author" content="Gemini 中文指南">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://geminiai-cn.com/models.html">
-    <meta property="og:title" content="Gemini 模型对比与选型-Pro、Flash 及多模态模型 | Gemini 中文指南">
-    <meta property="og:description" content="Gemini 中文指南模型目录，介绍 Google Gemini Pro、Flash、Flash-Lite、Nano Banana、Live 与 Embedding 的功能差异，提供参数对比、API 型号、版本状态和选型建议，帮助读者按科研、编程、图片与语音任务了解 Gemini 模型。">
+    <meta property="og:title" content="Gemini 4 模型对比与选型 | Hydrogen、Neon、Carbon、Argon">
+    <meta property="og:description" content="对比 Gemini 4 Hydrogen、Neon、Carbon、Argon 的用途和模型标识，按任务查找 Nano Banana 3、Gemini Live 1、Live Duplex 1、Transcribe 和 Decision 2。附 Google 官方发布说明、3.x 参数与迁移建议。">
     <meta name="twitter:card" content="summary">
     <meta name="color-scheme" content="dark light">
     <link rel="canonical" href="https://geminiai-cn.com/models.html">
@@ -23,7 +23,7 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/models.css">
     <script src="js/models.js" defer></script>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Gemini 模型对比与选型-Pro、Flash 及多模态模型 | Gemini 中文指南", "url": "https://geminiai-cn.com/models.html", "inLanguage": "zh-CN", "dateModified": "2026-09-21", "description": "Gemini 中文指南模型目录，介绍 Google Gemini Pro、Flash、Flash-Lite、Nano Banana、Live 与 Embedding 的功能差异，提供参数对比、API 型号、版本状态和选型建议，帮助读者按科研、编程、图片与语音任务了解 Gemini 模型。", "mainEntity": {"@type": "ItemList", "numberOfItems": 19, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Gemini 3.8 Flash", "url": "https://geminiai-cn.com/models.html#gemini-3.8-flash"}, {"@type": "ListItem", "position": 2, "name": "Gemini 3.1 Pro", "url": "https://geminiai-cn.com/models.html#gemini-3.1-pro-preview"}, {"@type": "ListItem", "position": 3, "name": "Gemini 3.5 Flash-Lite", "url": "https://geminiai-cn.com/models.html#gemini-3.5-flash-lite"}, {"@type": "ListItem", "position": 4, "name": "Gemini 3.7 Flash", "url": "https://geminiai-cn.com/models.html#gemini-3.7-flash"}, {"@type": "ListItem", "position": 5, "name": "Gemini 3.6 Flash", "url": "https://geminiai-cn.com/models.html#gemini-3.6-flash"}, {"@type": "ListItem", "position": 6, "name": "Gemini 3.5 Flash", "url": "https://geminiai-cn.com/models.html#gemini-3.5-flash"}, {"@type": "ListItem", "position": 7, "name": "Gemini 3.1 Flash-Lite", "url": "https://geminiai-cn.com/models.html#gemini-3.1-flash-lite"}, {"@type": "ListItem", "position": 8, "name": "Nano Banana 2", "url": "https://geminiai-cn.com/models.html#gemini-3.1-flash-image"}, {"@type": "ListItem", "position": 9, "name": "Nano Banana Pro", "url": "https://geminiai-cn.com/models.html#gemini-3-pro-image"}, {"@type": "ListItem", "position": 10, "name": "Nano Banana 2 Lite", "url": "https://geminiai-cn.com/models.html#gemini-3.1-flash-lite-image"}, {"@type": "ListItem", "position": 11, "name": "Gemini 3.8 Live", "url": "https://geminiai-cn.com/models.html#gemini-3.8-live"}, {"@type": "ListItem", "position": 12, "name": "Gemini 3.8 Live Extended Thinking", "url": "https://geminiai-cn.com/models.html#gemini-3.8-live-extended-thinking"}, {"@type": "ListItem", "position": 13, "name": "Gemini 3.1 Flash TTS", "url": "https://geminiai-cn.com/models.html#gemini-3.1-flash-tts-preview"}, {"@type": "ListItem", "position": 14, "name": "Gemini 3.5 Transcribe", "url": "https://geminiai-cn.com/models.html#gemini-3.5-transcribe"}, {"@type": "ListItem", "position": 15, "name": "Gemini 3.5 Live Translate", "url": "https://geminiai-cn.com/models.html#gemini-3.5-live-translate-preview"}, {"@type": "ListItem", "position": 16, "name": "Gemini Omni Flash", "url": "https://geminiai-cn.com/models.html#gemini-omni-1.1-flash"}, {"@type": "ListItem", "position": 17, "name": "Gemini Embedding 2", "url": "https://geminiai-cn.com/models.html#gemini-embedding-2"}, {"@type": "ListItem", "position": 18, "name": "Gemini Embedding", "url": "https://geminiai-cn.com/models.html#gemini-embedding-001"}, {"@type": "ListItem", "position": 19, "name": "Gemini Robotics ER 2", "url": "https://geminiai-cn.com/models.html#gemini-robotics-er-2-preview"}]}, "isPartOf": {"@type": "WebSite", "name": "Gemini 中文指南", "url": "https://geminiai-cn.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Gemini 4 模型对比与选型 | Hydrogen、Neon、Carbon、Argon", "url": "https://geminiai-cn.com/models.html", "inLanguage": "zh-CN", "dateModified": "2026-12-18", "description": "对比 Gemini 4 Hydrogen、Neon、Carbon、Argon 的用途和模型标识，按任务查找 Nano Banana 3、Gemini Live 1、Live Duplex 1、Transcribe 和 Decision 2。附 Google 官方发布说明、3.x 参数与迁移建议。", "mainEntity": {"@type": "ItemList", "numberOfItems": 31, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Gemini 4 Hydrogen", "url": "https://geminiai-cn.com/models.html#gemini-4-hydrogen"}, {"@type": "ListItem", "position": 2, "name": "Gemini 4 Neon", "url": "https://geminiai-cn.com/models.html#gemini-4-neon"}, {"@type": "ListItem", "position": 3, "name": "Gemini 4 Carbon", "url": "https://geminiai-cn.com/models.html#gemini-4-carbon"}, {"@type": "ListItem", "position": 4, "name": "Gemini 4 Argon", "url": "https://geminiai-cn.com/models.html#gemini-4-argon"}, {"@type": "ListItem", "position": 5, "name": "Nano Banana 3", "url": "https://geminiai-cn.com/models.html#nano-banana-3"}, {"@type": "ListItem", "position": 6, "name": "Gemini Live 1", "url": "https://geminiai-cn.com/models.html#gemini-live-1"}, {"@type": "ListItem", "position": 7, "name": "Gemini Live Duplex 1", "url": "https://geminiai-cn.com/models.html#gemini-live-duplex-1"}, {"@type": "ListItem", "position": 8, "name": "Gemini Transcribe 1", "url": "https://geminiai-cn.com/models.html#gemini-transcribe-1"}, {"@type": "ListItem", "position": 9, "name": "Gemini Transcribe Live 1", "url": "https://geminiai-cn.com/models.html#gemini-transcribe-live-1"}, {"@type": "ListItem", "position": 10, "name": "Gemini 4 Live", "url": "https://geminiai-cn.com/models.html#gemini-4-live"}, {"@type": "ListItem", "position": 11, "name": "Gemini 4 Live Translate", "url": "https://geminiai-cn.com/models.html#gemini-4-live-translate"}, {"@type": "ListItem", "position": 12, "name": "Gemini Decision 2", "url": "https://geminiai-cn.com/models.html#gemini-decision-2"}, {"@type": "ListItem", "position": 13, "name": "Gemini 3.8 Flash", "url": "https://geminiai-cn.com/models.html#gemini-3.8-flash"}, {"@type": "ListItem", "position": 14, "name": "Gemini 3.1 Pro", "url": "https://geminiai-cn.com/models.html#gemini-3.1-pro-preview"}, {"@type": "ListItem", "position": 15, "name": "Gemini 3.5 Flash-Lite", "url": "https://geminiai-cn.com/models.html#gemini-3.5-flash-lite"}, {"@type": "ListItem", "position": 16, "name": "Gemini 3.7 Flash", "url": "https://geminiai-cn.com/models.html#gemini-3.7-flash"}, {"@type": "ListItem", "position": 17, "name": "Gemini 3.6 Flash", "url": "https://geminiai-cn.com/models.html#gemini-3.6-flash"}, {"@type": "ListItem", "position": 18, "name": "Gemini 3.5 Flash", "url": "https://geminiai-cn.com/models.html#gemini-3.5-flash"}, {"@type": "ListItem", "position": 19, "name": "Gemini 3.1 Flash-Lite", "url": "https://geminiai-cn.com/models.html#gemini-3.1-flash-lite"}, {"@type": "ListItem", "position": 20, "name": "Nano Banana 2", "url": "https://geminiai-cn.com/models.html#gemini-3.1-flash-image"}, {"@type": "ListItem", "position": 21, "name": "Nano Banana Pro", "url": "https://geminiai-cn.com/models.html#gemini-3-pro-image"}, {"@type": "ListItem", "position": 22, "name": "Nano Banana 2 Lite", "url": "https://geminiai-cn.com/models.html#gemini-3.1-flash-lite-image"}, {"@type": "ListItem", "position": 23, "name": "Gemini 3.8 Live", "url": "https://geminiai-cn.com/models.html#gemini-3.8-live"}, {"@type": "ListItem", "position": 24, "name": "Gemini 3.8 Live Extended Thinking", "url": "https://geminiai-cn.com/models.html#gemini-3.8-live-extended-thinking"}, {"@type": "ListItem", "position": 25, "name": "Gemini 3.1 Flash TTS", "url": "https://geminiai-cn.com/models.html#gemini-3.1-flash-tts-preview"}, {"@type": "ListItem", "position": 26, "name": "Gemini 3.5 Transcribe", "url": "https://geminiai-cn.com/models.html#gemini-3.5-transcribe"}, {"@type": "ListItem", "position": 27, "name": "Gemini 3.5 Live Translate", "url": "https://geminiai-cn.com/models.html#gemini-3.5-live-translate-preview"}, {"@type": "ListItem", "position": 28, "name": "Gemini Omni Flash", "url": "https://geminiai-cn.com/models.html#gemini-omni-1.1-flash"}, {"@type": "ListItem", "position": 29, "name": "Gemini Embedding 2", "url": "https://geminiai-cn.com/models.html#gemini-embedding-2"}, {"@type": "ListItem", "position": 30, "name": "Gemini Embedding", "url": "https://geminiai-cn.com/models.html#gemini-embedding-001"}, {"@type": "ListItem", "position": 31, "name": "Gemini Robotics ER 2", "url": "https://geminiai-cn.com/models.html#gemini-robotics-er-2-preview"}]}, "isPartOf": {"@type": "WebSite", "name": "Gemini 中文指南", "url": "https://geminiai-cn.com/"}}</script>
     <script>
     var _hmt = _hmt || [];
     (function() {
@@ -52,24 +52,24 @@
     <main id="main">
         <section class="models-hero container" aria-labelledby="page-title">
             <p class="breadcrumb"><a href="index.html">首页</a><span aria-hidden="true">/</span>模型系列</p>
-            <h1 id="page-title">认识 Gemini，<br><span>从选对模型开始。</span></h1>
-            <p class="hero-intro">从日常问答到代码、图片与实时语音，<br class="desktop-break">按任务了解各个型号的能力、区别和使用边界。</p>
+            <h1 id="page-title">认识 Gemini 4，<br><span>从选对模型开始。</span></h1>
+            <p class="hero-intro">对比 Hydrogen、Neon、Carbon 和 Argon，<br class="desktop-break">按任务了解各个型号的能力、区别和使用边界。</p>
             <div class="hero-actions"><a class="btn btn-primary" href="#catalog">浏览模型目录</a><a class="text-link" href="#choose">不知道怎么选？看这里 <span aria-hidden="true">↗</span></a></div>
         </section>
-        <div class="research-strip container"><p>资料核对：<time datetime="2026-09-20">2026 年 9 月 20 日</time><span>基于 Google 官方文档 · Gemini API 口径</span></p><a href="#sources">查看资料来源 ↗</a></div>
+        <div class="research-strip container"><p>资料核对：<time datetime="2026-12-18">2026 年 12 月 18 日</time><span>新型号依据 Google 发布公告 · 旧版规格见下表</span></p><a href="#sources">查看资料来源 ↗</a></div>
         <section class="container models-section" id="choose" aria-labelledby="choose-title">
             <div class="section-heading"><h2 id="choose-title">先看你想完成什么</h2><p>以下是选型起点，最终用你的真实任务比较效果、延迟与费用。</p></div>
             <div class="task-grid">
-                <a href="#gemini-3.8-flash" class="task-item"><span class="task-label">写代码 / 做分析</span><strong>Gemini 3.8 Flash</strong><span>先评估通用能力，复杂推理再对比 Pro。 <b aria-hidden="true">↗</b></span></a>
-                <a href="#gemini-3.5-flash-lite" class="task-item"><span class="task-label">大量任务 / 控制成本</span><strong>3.5 Flash-Lite</strong><span>适合提取、翻译与高频轻量工作流。 <b aria-hidden="true">↗</b></span></a>
-                <a href="#gemini-3.1-flash-image" class="task-item"><span class="task-label">生成图片 / 修改图片</span><strong>Nano Banana 2</strong><span>效率优先的图片生成与编辑起点。 <b aria-hidden="true">↗</b></span></a>
-                <a href="#gemini-3.8-live" class="task-item"><span class="task-label">实时语音 / 对话助理</span><strong>Gemini 3.8 Live</strong><span>需要双向语音交互时，从 Live 开始。 <b aria-hidden="true">↗</b></span></a>
+                <a href="#gemini-4-hydrogen" class="task-item"><span class="task-label">日常编程 / 快速迭代</span><strong>Gemini 4 Hydrogen</strong><span>从一段报错和一个失败用例开始。 <b aria-hidden="true">↗</b></span></a>
+                <a href="#gemini-4-neon" class="task-item"><span class="task-label">科研分析 / 复杂推理</span><strong>Gemini 4 Neon</strong><span>结合论文、图表和数据核对结论。 <b aria-hidden="true">↗</b></span></a>
+                <a href="#nano-banana-3" class="task-item"><span class="task-label">生成图片 / 局部编辑</span><strong>Nano Banana 3</strong><span>拆分图层或单独替换画面中的元素。 <b aria-hidden="true">↗</b></span></a>
+                <a href="#gemini-live-duplex-1" class="task-item"><span class="task-label">实时对话 / 画面反馈</span><strong>Gemini Live Duplex 1</strong><span>一边讲解，一边听取补充并跟踪画面。 <b aria-hidden="true">↗</b></span></a>
             </div>
         </section>
         <section class="container models-section" id="catalog" aria-labelledby="catalog-title">
-            <div class="section-heading"><h2 id="catalog-title">探索模型目录</h2><p>涵盖主要通用与专用型号。点开使用提示，了解能力边界。</p></div>
+            <div class="section-heading"><h2 id="catalog-title">探索模型目录</h2><p>前 12 项标注 2026 年官方公告日期。旧型号保留 9 月记录，当前可用性请查官方目录。</p></div>
             <div class="catalog-controls" hidden>
-                <div class="search-row"><label for="model-search">查找模型</label><input type="search" id="model-search" placeholder="搜索名称、API ID 或用途，例如：图片" autocomplete="off" aria-controls="model-grid"><span id="result-count" role="status" aria-live="polite">19 个模型</span></div>
+                <div class="search-row"><label for="model-search">查找模型</label><input type="search" id="model-search" placeholder="搜索名称、API ID 或用途，例如：图片" autocomplete="off" aria-controls="model-grid"><span id="result-count" role="status" aria-live="polite">31 个模型</span></div>
                 <div class="filter-list" role="group" aria-label="按模型用途筛选">
                     <button type="button" data-filter="all" aria-pressed="true" aria-controls="model-grid">全部模型</button>
                     <button type="button" data-filter="general" aria-pressed="false" aria-controls="model-grid">通用与推理</button>
@@ -77,15 +77,119 @@
                     <button type="button" data-filter="audio" aria-pressed="false" aria-controls="model-grid">语音与音频</button>
                     <button type="button" data-filter="video" aria-pressed="false" aria-controls="model-grid">视频生成</button>
                     <button type="button" data-filter="embedding" aria-pressed="false" aria-controls="model-grid">向量检索</button>
+                    <button type="button" data-filter="decision" aria-pressed="false" aria-controls="model-grid">分类与评分</button>
                     <button type="button" data-filter="special" aria-pressed="false" aria-controls="model-grid">机器人</button>
                 </div>
             </div>
             <div class="catalog-grid" id="model-grid">
+                    <article class="catalog-card" id="gemini-4-hydrogen" data-category="general">
+                        <div class="model-meta"><span>通用与推理</span><span class="model-status">11 月 12 日</span></div>
+                        <h3>Gemini 4 Hydrogen</h3>
+                        <code class="model-id">gemini-4-hydrogen</code>
+                        <p>快速完成日常编程、调试和多步工具调用。Google 将它列为从 3.8 Flash 升级时的候选模型。</p>
+                        <div class="model-use"><span>适合做什么</span>修复报错、补测试、整理文献</div>
+                        <details><summary>能力与使用提示</summary><p>约 100 万 token 上下文。可选 low、medium、high 和 xhigh 四档思考深度，默认 high。</p></details>
+                        <a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/" target="_blank" rel="noopener noreferrer">Google 发布说明 <span aria-hidden="true">↗</span><span class="sr-only">：Gemini 4 Hydrogen</span></a>
+                    </article>
+                    <article class="catalog-card" id="gemini-4-neon" data-category="general">
+                        <div class="model-meta"><span>通用与推理</span><span class="model-status">11 月 18 日</span></div>
+                        <h3>Gemini 4 Neon</h3>
+                        <code class="model-id">gemini-4-neon</code>
+                        <p>可综合电子表格、PDF、图表和音视频，适合需要反复核查证据的工程和科研任务。</p>
+                        <div class="model-use"><span>适合做什么</span>跨文件分析、代码审查、科研推理</div>
+                        <details><summary>能力与使用提示</summary><p>约 100 万 token 上下文。发布时 Gemini API 通过付费层提供，应用内的订阅与 API 计费分开。</p></details>
+                        <a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener noreferrer">Google 发布说明 <span aria-hidden="true">↗</span><span class="sr-only">：Gemini 4 Neon</span></a>
+                    </article>
+                    <article class="catalog-card" id="gemini-4-carbon" data-category="general">
+                        <div class="model-meta"><span>通用与推理</span><span class="model-status">11 月 10 日</span></div>
+                        <h3>Gemini 4 Carbon</h3>
+                        <code class="model-id">gemini-4-carbon</code>
+                        <p>适合需要持续跟踪中间结果、反复验证假设的长流程任务。</p>
+                        <div class="model-use"><span>适合做什么</span>多阶段项目、科学推理、复杂工程</div>
+                        <details><summary>能力与使用提示</summary><p>先约定每个阶段的验收标准，要求列出已经验证的结论和仍待确认的假设。</p></details>
+                        <a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/" target="_blank" rel="noopener noreferrer">Google 发布说明 <span aria-hidden="true">↗</span><span class="sr-only">：Gemini 4 Carbon</span></a>
+                    </article>
+                    <article class="catalog-card" id="gemini-4-argon" data-category="general">
+                        <div class="model-meta"><span>通用与推理</span><span class="model-status">10 月 13 日</span></div>
+                        <h3>Gemini 4 Argon</h3>
+                        <code class="model-id">gemini-4-argon</code>
+                        <p>面向复杂推理，可用于梳理大型代码库的依赖关系、比较系统设计方案。</p>
+                        <div class="model-use"><span>适合做什么</span>架构评审、模块拆分、技术方案比较</div>
+                        <details><summary>能力与使用提示</summary><p>可先要求列出改动影响和回归测试范围，再逐项验证建议。</p></details>
+                        <a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/" target="_blank" rel="noopener noreferrer">Google 发布说明 <span aria-hidden="true">↗</span><span class="sr-only">：Gemini 4 Argon</span></a>
+                    </article>
+                    <article class="catalog-card" id="nano-banana-3" data-category="image">
+                        <div class="model-meta"><span>图片生成</span><span class="model-status">12 月 8 日</span></div>
+                        <h3>Nano Banana 3</h3>
+                        <p>支持分离画面中的对象、拆分图层、生成透明背景，并在多轮编辑中保留其他元素。</p>
+                        <div class="model-use"><span>适合做什么</span>修改海报、替换文字、制作透明底素材</div>
+                        <details><summary>能力与使用提示</summary><p>先指定要保留的构图、光照和文字，再说明只修改哪个对象。具体编辑控件因产品而异。</p></details>
+                        <a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener noreferrer">Google 发布说明 <span aria-hidden="true">↗</span><span class="sr-only">：Nano Banana 3</span></a>
+                    </article>
+                    <article class="catalog-card" id="gemini-live-1" data-category="audio">
+                        <div class="model-meta"><span>语音与音频</span><span class="model-status">12 月 16 日</span></div>
+                        <h3>Gemini Live 1</h3>
+                        <code class="model-id">gemini-live-1</code>
+                        <p>面向实时语音助手，侧重长对话的声音一致性、跨语言沟通和任务完成。</p>
+                        <div class="model-use"><span>适合做什么</span>口语练习、语音问答、多轮对话</div>
+                        <details><summary>能力与使用提示</summary><p>Google 宣布在移动端 Gemini Live 推出。开发者可在 AI Studio 试用，接入时查看 Live Interactions API。</p></details>
+                        <a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" target="_blank" rel="noopener noreferrer">Google 发布说明 <span aria-hidden="true">↗</span><span class="sr-only">：Gemini Live 1</span></a>
+                    </article>
+                    <article class="catalog-card" id="gemini-live-duplex-1" data-category="audio">
+                        <div class="model-meta"><span>语音与音频</span><span class="model-status">12 月 16 日</span></div>
+                        <h3>Gemini Live Duplex 1</h3>
+                        <code class="model-id">gemini-live-duplex-1</code>
+                        <p>支持全双工音视频对话，在说话时仍能听到用户的补充，并持续观察共享画面。</p>
+                        <div class="model-use"><span>适合做什么</span>边画边讲、演示反馈、实时协作</div>
+                        <details><summary>能力与使用提示</summary><p>可在 AI Studio 试用。共享屏幕前关闭私密窗口，测试中途打断或画面变化后能否跟上进度。</p></details>
+                        <a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" target="_blank" rel="noopener noreferrer">Google 发布说明 <span aria-hidden="true">↗</span><span class="sr-only">：Gemini Live Duplex 1</span></a>
+                    </article>
+                    <article class="catalog-card" id="gemini-transcribe-1" data-category="audio">
+                        <div class="model-meta"><span>语音与音频</span><span class="model-status">12 月 10 日</span></div>
+                        <h3>Gemini Transcribe 1</h3>
+                        <p>将最长 8 小时的录音批量转为文字，可提供词级时间戳，方便回听核对。</p>
+                        <div class="model-use"><span>适合做什么</span>访谈整理、长录音转写、会议记录</div>
+                        <details><summary>能力与使用提示</summary><p>可提供最多 1,000 个自定义术语辅助识别。人名、数字和专业词仍需抽查原录音。</p></details>
+                        <a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener noreferrer">Google 发布说明 <span aria-hidden="true">↗</span><span class="sr-only">：Gemini Transcribe 1</span></a>
+                    </article>
+                    <article class="catalog-card" id="gemini-transcribe-live-1" data-category="audio">
+                        <div class="model-meta"><span>语音与音频</span><span class="model-status">12 月 10 日</span></div>
+                        <h3>Gemini Transcribe Live 1</h3>
+                        <p>对正在传入的音频流实时转写，适合需要边说边显示文字的场合。</p>
+                        <div class="model-use"><span>适合做什么</span>实时字幕、通话转写、在线会议</div>
+                        <details><summary>能力与使用提示</summary><p>需要文字记录时选流式转写，需要助手开口回应时看 Live 1 或 Live Duplex 1。</p></details>
+                        <a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener noreferrer">Google 发布说明 <span aria-hidden="true">↗</span><span class="sr-only">：Gemini Transcribe Live 1</span></a>
+                    </article>
+                    <article class="catalog-card" id="gemini-4-live" data-category="audio">
+                        <div class="model-meta"><span>语音与音频</span><span class="model-status">12 月 2 日</span></div>
+                        <h3>Gemini 4 Live</h3>
+                        <p>在 3.8 Live 基础上改进实时语音交互，可结合摄像头或共享屏幕理解场景变化。</p>
+                        <div class="model-use"><span>适合做什么</span>实时讲解、画面问答、语音助手</div>
+                        <details><summary>能力与使用提示</summary><p>发布时主动视频功能在 Live API 中处于预览阶段。还可比较 12 月 16 日发布的 Live 1 系列。</p></details>
+                        <a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener noreferrer">Google 发布说明 <span aria-hidden="true">↗</span><span class="sr-only">：Gemini 4 Live</span></a>
+                    </article>
+                    <article class="catalog-card" id="gemini-4-live-translate" data-category="audio">
+                        <div class="model-meta"><span>语音与音频</span><span class="model-status">12 月 2 日</span></div>
+                        <h3>Gemini 4 Live Translate</h3>
+                        <p>面向实时语音翻译，在跨语言交流中将说话内容译成目标语言。</p>
+                        <div class="model-use"><span>适合做什么</span>双语会议、跨语言沟通、现场翻译</div>
+                        <details><summary>能力与使用提示</summary><p>Google Translate 和 Meet 的开放范围各有不同，请在实际入口确认语种与账号支持。</p></details>
+                        <a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener noreferrer">Google 发布说明 <span aria-hidden="true">↗</span><span class="sr-only">：Gemini 4 Live Translate</span></a>
+                    </article>
+                    <article class="catalog-card" id="gemini-decision-2" data-category="decision">
+                        <div class="model-meta"><span>分类与评分</span><span class="model-status">12 月 15 日</span></div>
+                        <h3>Gemini Decision 2</h3>
+                        <code class="model-id">gemini-decision-2</code>
+                        <p>对文字、图片、音视频或 PDF 提出固定问题，直接返回选项概率或评分。</p>
+                        <div class="model-use"><span>适合做什么</span>文档分类、条件筛选、按标准评分</div>
+                        <details><summary>能力与使用提示</summary><p>通过 Gemini Decisions API 使用。先用人工标注样本校准阈值，低置信度结果交给人工复核。</p></details>
+                        <a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener noreferrer">Google 发布说明 <span aria-hidden="true">↗</span><span class="sr-only">：Gemini Decision 2</span></a>
+                    </article>
                     <article class="catalog-card" id="gemini-3.8-flash" data-category="general">
                         <div class="model-meta"><span>通用与推理</span><span class="model-status">稳定版</span></div>
                         <h3>Gemini 3.8 Flash</h3>
                         <code class="model-id">gemini-3.8-flash</code>
-                        <p>面向长流程软件工程、自主智能体和复杂企业工作流的 Flash 模型。适合作为新项目的通用模型评估起点。</p>
+                        <p>面向长流程软件工程、自主智能体和复杂企业工作流的 Flash 模型。已有项目可与 Gemini 4 Hydrogen 对照测试。</p>
                         <div class="model-use"><span>适合做什么</span>代码开发、多步工具调用、文档理解</div>
                         <details><summary>能力与使用提示</summary><p>输入支持文本、图片、视频、音频和 PDF；输出为文本。支持思考、结构化输出与搜索接地。</p></details>
                         <a class="source-link" href="https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash" target="_blank" rel="noopener noreferrer">官方资料 <span aria-hidden="true">↗</span><span class="sr-only">：Gemini 3.8 Flash</span></a>
@@ -114,7 +218,7 @@
                         <code class="model-id">gemini-3.7-flash</code>
                         <p>上一代 Flash 模型，侧重复杂编码、智能体工作流与多步任务执行。</p>
                         <div class="model-use"><span>适合做什么</span>现有编码应用、智能体版本对比</div>
-                        <details><summary>能力与使用提示</summary><p>已有集成可继续评估；新项目可同时测试 3.8 Flash。版本号不能替代真实业务评测。</p></details>
+                        <details><summary>能力与使用提示</summary><p>已有集成可继续评估；新项目可同时测试 Gemini 4 Hydrogen。版本号不能替代真实业务评测。</p></details>
                         <a class="source-link" href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener noreferrer">官方资料 <span aria-hidden="true">↗</span><span class="sr-only">：Gemini 3.7 Flash</span></a>
                     </article>
                     <article class="catalog-card" id="gemini-3.6-flash" data-category="general">
@@ -257,10 +361,23 @@
             <noscript><p class="section-note">当前显示全部模型。可使用浏览器的页面查找功能搜索型号。</p></noscript>
         </section>
         <section class="container models-section" id="compare" aria-labelledby="compare-title">
-            <div class="section-heading"><h2 id="compare-title">关键参数，放在一起看</h2><p>同样叫 Gemini，不代表输入、输出和调用方式相同。</p></div>
+            <div class="section-heading"><h2 id="compare-title">Gemini 4 通用模型怎么选？</h2><p>按任务选择起点，再用同一批材料比较质量、耗时和实际费用。</p></div>
+            <div class="spec-table-wrap" role="region" aria-label="Gemini 4 对比，可横向滚动" tabindex="0">
+                <table class="spec-table">
+                    <caption>Google 在 2026 年公布的 Gemini 4 通用型号</caption>
+                    <thead><tr><th scope="col">型号</th><th scope="col">公告日期</th><th scope="col">模型 ID</th><th scope="col">适合任务</th><th scope="col">测试示例</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/" target="_blank" rel="noopener noreferrer">Gemini 4 Hydrogen ↗</a></th><td>11 月 12 日</td><td><code>gemini-4-hydrogen</code></td><td>日常迭代</td><td>复现报错，补充回归测试</td></tr>
+                        <tr><th scope="row"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener noreferrer">Gemini 4 Neon ↗</a></th><td>11 月 18 日</td><td><code>gemini-4-neon</code></td><td>综合分析</td><td>核对论文图表和统计结果</td></tr>
+                        <tr><th scope="row"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/" target="_blank" rel="noopener noreferrer">Gemini 4 Carbon ↗</a></th><td>11 月 10 日</td><td><code>gemini-4-carbon</code></td><td>长期任务</td><td>分阶段检查研究方案和实现</td></tr>
+                        <tr><th scope="row"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/" target="_blank" rel="noopener noreferrer">Gemini 4 Argon ↗</a></th><td>10 月 13 日</td><td><code>gemini-4-argon</code></td><td>复杂结构</td><td>梳理项目依赖，设计拆分方案</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="section-note">Hydrogen 与 Neon 的官方公告均列出约 100 万 token 上下文窗口。具体文件限制和可用模型以产品入口为准。<a class="text-link" href="gemini-4-guide.html">查看 Gemini 4 选型与实测步骤 →</a></p>
             <div class="spec-table-wrap" role="region" aria-label="模型参数对比，可横向滚动" tabindex="0">
                 <table class="spec-table">
-                    <caption>常用型号的官方规格（tokens 为 token 数，不是字数）</caption>
+                    <caption>3.x 和 Embedding 2 规格参考（2026 年 9 月整理，token 数与字数不同）</caption>
                     <thead><tr><th scope="col">型号</th><th scope="col">输入上限</th><th scope="col">输出上限 / 维度</th><th scope="col">输入 → 输出</th><th scope="col">选型重点</th></tr></thead>
                     <tbody>
                         <tr><th scope="row"><a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash" target="_blank" rel="noopener noreferrer">3.8 Flash ↗</a></th><td>1,048,576</td><td>65,536 tokens</td><td>文本、图片、视频、音频、PDF → 文本</td><td>通用任务与智能体</td></tr>
@@ -279,9 +396,9 @@
             <div class="version-guide"><div><h3>稳定版</h3><p>适合需要固定版本的正式应用。仍需关注生命周期公告。</p></div><div><h3>预览版</h3><p>可用于评估新能力，可能有更严格的限额和版本变动。</p></div><div><h3>Latest 别名</h3><p>会随新发布切换到不同版本，需要可复现结果时优先固定 ID。</p></div></div>
             <details class="legacy-group"><summary>仍需了解的历史与存量型号</summary><div class="legacy-content">
                 <dl>
-                    <div><dt>Gemini 2.5 Pro / Flash / Flash-Lite</dt><dd><code>gemini-2.5-pro</code>、<code>gemini-2.5-flash</code>、<code>gemini-2.5-flash-lite</code>。分别面向复杂推理、低延迟任务与成本敏感应用。官方当前未公布这三个稳定型号的关停日期。</dd></div>
-                    <div><dt>Gemini 3 Flash Preview</dt><dd><code>gemini-3-flash-preview</code> 仍列为预览型号；弃用页建议替换为 <code>gemini-3.6-flash</code>，新应用也可评估较新的 Flash 稳定版。</dd></div>
-                    <div><dt>旧 Live 与 TTS 型号</dt><dd><code>gemini-3.1-flash-live-preview</code> 与 <code>gemini-2.5-flash-native-audio-preview-12-2025</code> 建议迁移至 3.8 Live。<code>gemini-2.5-flash-preview-tts</code>、<code>gemini-2.5-pro-preview-tts</code> 建议评估 3.1 Flash TTS。</dd></div>
+                    <div><dt>Gemini 2.5 Pro / Flash / Flash-Lite</dt><dd><code>gemini-2.5-pro</code>、<code>gemini-2.5-flash</code>、<code>gemini-2.5-flash-lite</code>。分别面向复杂推理、低延迟任务与成本敏感应用。请查看下方弃用公告核实可用性。</dd></div>
+                    <div><dt>Gemini 3 Flash Preview</dt><dd><code>gemini-3-flash-preview</code> 属于旧预览型号。新项目可评估 Hydrogen。</dd></div>
+                    <div><dt>旧 Live 与 TTS 型号</dt><dd><code>gemini-3.1-flash-live-preview</code> 与 <code>gemini-2.5-flash-native-audio-preview-12-2025</code> 可对比 Live 1 与 Live Duplex 1。<code>gemini-2.5-flash-preview-tts</code>、<code>gemini-2.5-pro-preview-tts</code> 建议评估 3.1 Flash TTS。</dd></div>
                     <div><dt>Nano Banana（Gemini 2.5 Flash Image）</dt><dd><code>gemini-2.5-flash-image</code> 已弃用，官方列出 2026-10-02 关停计划。价格页建议迁移至 Nano Banana 2 或 Nano Banana 2 Lite。</dd></div>
                     <div><dt>已关闭的常见型号</dt><dd>Gemini 2.0 Flash / Flash-Lite、<code>gemini-3-pro-preview</code>、<code>gemini-3.1-flash-lite-preview</code>，以及旧的 Nano Banana 2 / Pro 图片预览端点。不要直接复制旧教程中的 ID。</dd></div>
                 </dl>
@@ -291,6 +408,7 @@
         <section class="container models-section" id="faq" aria-labelledby="faq-title">
             <div class="section-heading"><h2 id="faq-title">选模型时，常见的几个问题</h2></div>
             <div class="models-faq">
+                <details><summary>3.8 Flash 项目如何评估 Gemini 4？</summary><p>Google 在 Hydrogen 公告中提到了从 3.8 Flash 升级的场景。先用相同输入对照检查任务成功率、输出格式、工具调用和费用，再决定是否迁移。需要跨材料推理时也可测试 Neon。</p></details>
                 <details><summary>Pro、Flash 和 Flash-Lite 怎么选？</summary><p>先看任务，再看后缀。Flash 可以作为通用与智能体应用的评估起点；复杂推理可对比 Pro；大量简单、边界明确的任务可以先测 Flash-Lite。不同代际不能仅凭后缀排序，也没有对所有任务都最好的一个模型。</p></details>
                 <details><summary>能理解图片，是否就能生成图片？</summary><p>不能这样推断。3.8 Flash、3.1 Pro 等支持图片输入，但输出是文本。生成或编辑图片需要 Nano Banana 系列的 Image 型号；生成视频则需要 Omni Flash 等视频模型。</p></details>
                 <details><summary>Gemini App 里的名称与 API 型号完全相同吗？</summary><p>不完全相同。Gemini App 的模式、套餐与功能入口和开发者 API 的具体端点是不同层次。本文以 Gemini API 文档为准，不把 App 套餐或界面名称当作 API ID，也不据此承诺所有账号都能使用。</p></details>
@@ -299,8 +417,9 @@
             </div>
         </section>
         <section class="container models-section sources-section" id="sources" aria-labelledby="sources-title">
-            <div class="section-heading"><h2 id="sources-title">资料来源与整理说明</h2><p>核对日期：2026-09-20。内容为官方资料的中文整理，选型建议是本站的使用建议。</p></div>
+            <div class="section-heading"><h2 id="sources-title">资料来源与整理说明</h2><p>2026 年 12 月 18 日核对新增型号的 Google 发布说明。任务示例为本站建议，旧版规格保留 9 月资料。</p></div>
             <ol class="source-list">
+                <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/" target="_blank" rel="noopener noreferrer">Google · Gemini 模型公告 RSS ↗</a><span>近期发布记录。各型号卡片可直达对应的 Google 公告。</span></li>
                 <li><a href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener noreferrer">Google AI for Developers · 模型目录 ↗</a><span>家族划分、模型简介和 API 名称。</span></li>
                 <li><a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash" target="_blank" rel="noopener noreferrer">Gemini 3.8 Flash · 型号详情 ↗</a><span>输入输出、token 限制、工具与稳定版状态。</span></li>
                 <li><a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.1-pro-preview" target="_blank" rel="noopener noreferrer">Gemini 3.1 Pro · 型号详情 ↗</a><span>预览版规格与 customtools 变体。</span></li>

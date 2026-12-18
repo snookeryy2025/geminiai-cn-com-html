@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- SEO Meta Tags -->
-    <title>Google Gemini 3.1 与 3.8 Flash 模型资料与使用参考</title>
-    <meta name="description" content="整理 Google Gemini 3.1 与 Gemini 3.8 Flash 的模型资料、官方入口、能力特点和第三方平台参考，帮助读者了解模型选择与使用边界。">
+    <title>Gemini 3.1 Pro 与 3.8 Flash 对比及 Gemini 4 选型建议</title>
+    <meta name="description" content="比较 Gemini 3.1 Pro Preview 与 3.8 Flash 的用途，了解 Gemini 4 Hydrogen 和 Neon 的选型方法，以及如何核对官方入口、项目权限和第三方平台的具体型号。">
     <meta name="keywords" content="Google AI, Gemini 3.1, Gemini 3.8 Flash, Gemini 模型资料, Gemini 使用参考, AI 聚合平台">
     <meta name="author" content="AI 探索者">
     <meta name="robots" content="index, follow">
     
     <!-- Open Graph Meta Tags (适配社交媒体分享) -->
-    <meta property="og:title" content="Google Gemini 3.1 与 3.8 Flash 模型资料与使用参考">
-    <meta property="og:description" content="整理 Google Gemini 3.1 与 Gemini 3.8 Flash 的模型资料、官方入口、能力特点和第三方平台参考，帮助读者了解模型选择与使用边界。">
+    <meta property="og:title" content="Gemini 3.1 Pro 与 3.8 Flash 对比及 Gemini 4 选型建议">
+    <meta property="og:description" content="比较 Gemini 3.1 Pro Preview 与 3.8 Flash 的用途，了解 Gemini 4 Hydrogen 和 Neon 的选型方法，以及如何核对官方入口、项目权限和第三方平台的具体型号。">
     <meta property="og:type" content="article">
     <meta property="og:locale" content="zh_CN">
 
@@ -23,7 +23,7 @@
     <meta property="og:url" content="https://geminiai-cn.com/gemini-3-1-3-8-flash-china-guide.html">
     <meta property="og:site_name" content="Gemini 中文指南">
     <meta name="twitter:card" content="summary">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://geminiai-cn.com/gemini-3-1-3-8-flash-china-guide.html#article", "url": "https://geminiai-cn.com/gemini-3-1-3-8-flash-china-guide.html", "headline": "Google Gemini 3.1 与 3.8 Flash 模型资料与使用参考", "description": "整理 Google Gemini 3.1 与 Gemini 3.8 Flash 的模型资料、官方入口、能力特点和第三方平台参考，帮助读者了解模型选择与使用边界。", "keywords": ["Google AI", "Gemini 3.1", "Gemini 3.8 Flash", "Gemini 模型资料", "Gemini 使用参考", "AI 聚合平台"], "inLanguage": "zh-CN", "dateModified": "2026-09-25", "author": {"@type": "Person", "name": "AI 探索者"}, "mainEntityOfPage": "https://geminiai-cn.com/gemini-3-1-3-8-flash-china-guide.html", "isPartOf": {"@type": "WebSite", "name": "Gemini 中文指南", "url": "https://geminiai-cn.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://geminiai-cn.com/"}, {"@type": "ListItem", "position": 2, "name": "使用指南", "item": "https://geminiai-cn.com/gemini-guide.html"}, {"@type": "ListItem", "position": 3, "name": "Gemini 3.1 与 3.8 Flash", "item": "https://geminiai-cn.com/gemini-3-1-3-8-flash-china-guide.html"}]}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://geminiai-cn.com/gemini-3-1-3-8-flash-china-guide.html#article", "url": "https://geminiai-cn.com/gemini-3-1-3-8-flash-china-guide.html", "headline": "Gemini 3.1 Pro 与 3.8 Flash 对比及 Gemini 4 选型建议", "description": "比较 Gemini 3.1 Pro Preview 与 3.8 Flash 的用途，了解 Gemini 4 Hydrogen 和 Neon 的选型方法，以及如何核对官方入口、项目权限和第三方平台的具体型号。", "keywords": ["Google AI", "Gemini 3.1", "Gemini 3.8 Flash", "Gemini 模型资料", "Gemini 使用参考", "AI 聚合平台"], "inLanguage": "zh-CN", "dateModified": "2026-12-18", "author": {"@type": "Person", "name": "AI 探索者"}, "mainEntityOfPage": "https://geminiai-cn.com/gemini-3-1-3-8-flash-china-guide.html", "isPartOf": {"@type": "WebSite", "name": "Gemini 中文指南", "url": "https://geminiai-cn.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://geminiai-cn.com/"}, {"@type": "ListItem", "position": 2, "name": "使用指南", "item": "https://geminiai-cn.com/gemini-guide.html"}, {"@type": "ListItem", "position": 3, "name": "Gemini 3.1 与 3.8 Flash", "item": "https://geminiai-cn.com/gemini-3-1-3-8-flash-china-guide.html"}]}]}</script>
 
     <style>
         :root {
@@ -197,12 +197,12 @@
     <nav class="site-breadcrumb" aria-label="面包屑">
         <a href="index.html">首页</a><a href="gemini-guide.html">使用指南</a><span aria-current="page">Gemini 3.1 与 3.8 Flash</span>
     </nav>
-        <h1>Google Gemini 3.1 与 3.8 Flash 模型资料与使用参考</h1>
+        <h1>Gemini 3.1 Pro 与 3.8 Flash 对比及 Gemini 4 选型建议</h1>
 
     <!-- 概要区块：大约160字 -->
     <div class="summary-block">
         <span class="summary-title">【全文概要】</span>
-        本文整理 Google Gemini 3.1 与 Gemini 3.8 Flash 的模型特点、官方入口和常见使用场景，并提供第三方平台参考。具体功能、可用性、价格和账号要求请以对应平台及官方文档的当前说明为准。
+        本文比较旧项目中常见的 Gemini 3.1 Pro Preview 与 Gemini 3.8 Flash，说明如何从具体的模型 ID 确认版本。准备升级到 Gemini 4 时，可以按任务选择 Hydrogen 或 Neon，再用同一批样本对照测试结果。
     </div>
 
     <!-- 推广区块 -->
@@ -221,27 +221,25 @@
         
         <!-- 新增免责声明 -->
         <div class="disclaimer-note">
-            * 郑重提示：以上平台均为第三方独立运营的网站，与 Google / Gemini 官方网站无任何关联。请在访问前自行查看平台的服务、价格与隐私说明。
+            以上为推荐网站，不代表任何官方。
         </div>
     </div>
 
     <!-- 正文区块 1 -->
     <div class="content-section">
-        <h2>一、 寻找 Gemini 官网入口：Google AI 的全新布局</h2>
-        <p>随着人工智能技术发展，Google 推出的 Gemini 系列模型因多模态能力受到关注。本文整理 Gemini 官网入口以及 3.1、3.8 Flash 两个型号的公开资料，供读者了解其定位和使用场景。</p>
+        <h2>一、在哪里核对模型名称？</h2>
+        <p>先在 <a href="https://gemini.google.com/">Gemini 应用</a>查看当前账号提供的选项。开发者应在 <a href="https://aistudio.google.com/">Google AI Studio</a> 核对 API 型号和项目权限。应用中的模式名称可能与 API 标识不同。</p>
         <p>官方产品的支持范围、账号要求和可用功能可能随地区、设备与版本变化。本文只提供公开信息整理，不代表 Google 或 Gemini 官方立场，也不提供账号、访问或技术服务。</p>
     </div>
 
     <!-- 正文区块 2 -->
     <div class="content-section">
-        <h2>二、 深度解析：Gemini 3.1 与 Gemini 3.8 Flash 核心优势</h2>
-        <p>为了满足不同层级的需求，Google 对 Gemini 模型进行了精细化区分。目前的明星产品莫过于 Gemini 3.1 与极速版的 Gemini 3.8 Flash。</p>
-        
-        <h3>1. 旗舰级算力：Gemini 3.1</h3>
-        <p>Gemini 3.1 面向较长上下文、复杂逻辑推理和代码编写等任务。进行学术研究、长篇写作或数据分析时，可将其作为候选型号，并结合官方文档与实际任务进行评估。</p>
-
-        <h3>2. 极速轻量化：Gemini 3.8 Flash</h3>
-        <p>相较于 3.1，Gemini 3.8 Flash 更侧重响应效率和常见交互场景。客服机器人、日常问答等应用应根据接口文档、延迟、价格和输出质量进行实际测试。</p>
+        <h2>二、3.1 Pro、3.8 Flash 和 Gemini 4 怎么选？</h2>
+        <h3>3.1 Pro Preview 与复杂推理</h3>
+        <p>仅写“Gemini 3.1”无法区分 Pro、Flash-Lite 和图片模型。若旧配置是 gemini-3.1-pro-preview，可选一份包含多张表格的报告，比较它与 Gemini 4 Neon 在数字核对和出处标注上的表现。</p>
+        <h3>3.8 Flash 与日常编程</h3>
+        <p>旧配置使用 gemini-3.8-flash 时，可参考<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/" target="_blank" rel="noopener noreferrer">Google 的 Hydrogen 公告 ↗</a>。用一个失败测试比较修复后的结果、工具调用次数和费用，再决定是否切换。</p>
+        <p><a href="gemini-4-guide.html">查看 Gemini 4 选型指南和测试提示词</a> · <a href="models.html#compare">对照模型 ID 与旧版参数</a></p>
     </div>
 
     <!-- 正文区块 3 -->

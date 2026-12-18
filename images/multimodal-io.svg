@@ -34,7 +34,7 @@
         <circle cx="100" cy="100" r="90" fill="url(#grad1)" stroke="white" stroke-width="3" stroke-opacity="0.3">
         </circle>
         <text x="100" y="90" font-family="Arial" font-size="28" font-weight="bold" fill="white" text-anchor="middle">Gemini</text>
-        <text x="100" y="125" font-family="Arial" font-size="22" font-weight="bold" fill="white" text-anchor="middle">3.8 Flash</text>
+        <text x="100" y="125" font-family="Arial" font-size="22" font-weight="bold" fill="white" text-anchor="middle">4 Neon</text>
         
         <!-- Native Multimodal Label -->
         <text x="100" y="230" font-family="Arial" font-size="16" fill="#e8eaed" text-anchor="middle" opacity="0.9">Native Multimodal</text>

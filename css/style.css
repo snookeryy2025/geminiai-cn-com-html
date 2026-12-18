@@ -727,6 +727,15 @@ pre {
 
 /* Mobile Responsive Adjustments */
 @media (max-width: 768px) {
+    .overview-grid, .models-comparison, .applications-grid, .testimonials-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .model-card {
+        padding: 24px;
+        overflow-wrap: anywhere;
+    }
+
     .dev-content {
         flex-direction: column-reverse;
         gap: 32px;

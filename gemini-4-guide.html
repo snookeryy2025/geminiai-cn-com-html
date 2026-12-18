@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini 4 怎么选？Hydrogen、Neon、Carbon 与 Argon 对比</title>
+    <meta name="description" content="Gemini 4 选型指南，结合 Google 2026 年 10 至 12 月的公告，比较 Hydrogen、Neon、Carbon 与 Argon 的编程、文档分析和科研用途。附 3.8 Flash 升级测试步骤、提示词示例，以及 Nano Banana 3、Live、Transcribe 和 Decision 2 的选择建议。">
+    <meta name="keywords" content="Gemini 4,Gemini 4 Hydrogen,Gemini 4 Neon,Gemini 4 Carbon,Gemini 4 Argon">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta property="og:type" content="article">
+    <meta property="article:section" content="Gemini 使用指南">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:site_name" content="Gemini 中文指南">
+    <meta property="og:title" content="Gemini 4 怎么选？Hydrogen、Neon、Carbon 与 Argon 对比">
+    <meta property="og:description" content="Gemini 4 选型指南，结合 Google 2026 年 10 至 12 月的公告，比较 Hydrogen、Neon、Carbon 与 Argon 的编程、文档分析和科研用途。附 3.8 Flash 升级测试步骤、提示词示例，以及 Nano Banana 3、Live、Transcribe 和 Decision 2 的选择建议。">
+    <meta property="og:url" content="https://geminiai-cn.com/gemini-4-guide.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Gemini 4 怎么选？Hydrogen、Neon、Carbon 与 Argon 对比">
+    <meta name="twitter:description" content="Gemini 4 选型指南，结合 Google 2026 年 10 至 12 月的公告，比较 Hydrogen、Neon、Carbon 与 Argon 的编程、文档分析和科研用途。附 3.8 Flash 升级测试步骤、提示词示例，以及 Nano Banana 3、Live、Transcribe 和 Decision 2 的选择建议。">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="canonical" href="https://geminiai-cn.com/gemini-4-guide.html">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/article.css">
+    <script type="application/ld+json">
+    {
+      "@context":"https://schema.org",
+      "@graph":[
+        {"@type":"WebSite","@id":"https://geminiai-cn.com/#website","url":"https://geminiai-cn.com/","name":"Gemini 中文指南","inLanguage":"zh-CN"},
+        {"@type":"WebPage","@id":"https://geminiai-cn.com/gemini-4-guide.html#webpage","url":"https://geminiai-cn.com/gemini-4-guide.html","name":"Gemini 4 怎么选？Hydrogen、Neon、Carbon 与 Argon 对比","description":"Gemini 4 选型指南，结合 Google 2026 年 10 至 12 月的公告，比较 Hydrogen、Neon、Carbon 与 Argon 的编程、文档分析和科研用途。附 3.8 Flash 升级测试步骤、提示词示例，以及 Nano Banana 3、Live、Transcribe 和 Decision 2 的选择建议。","inLanguage":"zh-CN","dateModified":"2026-12-18","isPartOf":{"@id":"https://geminiai-cn.com/#website"},"mainEntity":{"@id":"https://geminiai-cn.com/gemini-4-guide.html#article"}},
+        {"@type":"Article","@id":"https://geminiai-cn.com/gemini-4-guide.html#article","headline":"Gemini 4 怎么选？Hydrogen、Neon、Carbon 与 Argon 对比","description":"Gemini 4 选型指南，结合 Google 2026 年 10 至 12 月的公告，比较 Hydrogen、Neon、Carbon 与 Argon 的编程、文档分析和科研用途。附 3.8 Flash 升级测试步骤、提示词示例，以及 Nano Banana 3、Live、Transcribe 和 Decision 2 的选择建议。","inLanguage":"zh-CN","dateModified":"2026-12-18","mainEntityOfPage":{"@id":"https://geminiai-cn.com/gemini-4-guide.html#webpage"},"articleSection":"Gemini 使用指南","keywords":["Gemini 4","Hydrogen","Neon","Carbon","Argon"]},
+        {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://geminiai-cn.com/"},{"@type":"ListItem","position":2,"name":"使用指南","item":"https://geminiai-cn.com/gemini-guide.html"},{"@type":"ListItem","position":3,"name":"Gemini 4 选型","item":"https://geminiai-cn.com/gemini-4-guide.html"}]}
+      ]
+    }
+    </script>
+    <script src="js/article.js" defer></script>
+</head>
+<body class="article-page" id="top">
+    <a class="skip-link" href="#article">跳转到正文</a>
+    <header class="site-header">
+        <nav class="container">
+            <div class="logo"><a href="index.html">Gemini <span>AI</span></a></div>
+            <ul class="nav-links">
+                <li><a href="index.html#overview">概览</a></li>
+                <li><a href="models.html">模型系列</a></li>
+                <li><a href="index.html#features">核心特性</a></li>
+                <li><a href="index.html#applications">科研应用</a></li>
+                <li><a href="index.html#developers">开发者</a></li>
+                <li><a href="index.html#faq">常见问题</a></li>
+                <li><a href="privacy-policy.html">隐私政策</a></li>
+                <li><a href="gemini-guide.html" class="nav-cta-link">使用指南</a></li>
+            </ul>
+            <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Gemini 官方网站</a>
+        </nav>
+    </header>
+    <main class="container article-shell">
+        <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><a href="gemini-guide.html">使用指南</a><span aria-hidden="true">/</span><span aria-current="page">Gemini 4 选型</span></nav>
+        <header class="article-header">
+            <p class="article-edition">使用指南 <span>2026 年 12 月 18 日</span></p>
+            <h1>Gemini 4 怎么选？Hydrogen、Neon、Carbon 与 Argon 对比</h1>
+            <div class="article-actions"><a href="models.html#compare" class="article-button">查看型号对比表 →</a><a class="article-text-link" href="#test">试一组对照任务 ↓</a></div>
+        </header>
+        <div class="reading-layout">
+            <article id="article" class="article-content" aria-label="Gemini 4 模型选型指南">
+                <section id="summary" class="summary-section">
+                    <h2>先看你要交付什么</h2>
+                    <p>Gemini 4 怎么选？如果今天要修好一段脚本，先试 Hydrogen。如果要从几份报告里找出数字对不上的原因，先试 Neon。项目横跨多个阶段时，可以让 Carbon 规划和复查。改动涉及许多模块时，可以请 Argon 分析依赖关系。下面用同一份研究报告和配套代码，说明四种模型各自适合接手哪一步，以及怎样验证结果。</p>
+                </section>
+                <section id="general">
+                    <h2>四款 Gemini 4 通用模型有何区别？</h2>
+                    <div class="path-section">
+                        <h3>Hydrogen 适合快速修改和验证代码</h3>
+                        <p>假设报告中有一张表少了两行，日志显示日期解析失败。把出错的几行脱敏样本、预期结果和脚本交给 Hydrogen，让它先写一个能复现问题的测试，再做最小修改。检查修复后原有测试能否通过。</p>
+                        <p><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/" target="_blank" rel="noopener noreferrer">11 月 12 日的 Hydrogen 公告 ↗</a>列出了四档思考深度。默认是 high。可以把同一任务分别交给 medium 和 high，比较耗时以及是否遗漏异常输入。</p>
+                    </div>
+                    <div class="path-section">
+                        <h3>Neon 适合跨文件核对证据</h3>
+                        <p>修完脚本后，如果图表样本量依然和正文不一致，给 Neon 提供正文、数据字典和统计表，让它分别找出入组、排除和最终分析的人数。要求每个数字带页码或单元格位置，便于回查。</p>
+                        <p><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener noreferrer">11 月 18 日的 Neon 公告 ↗</a>提到它能综合表格、PDF、图表、音频和视频。Neon 与 Hydrogen 都有约 100 万 token 的上下文窗口，各产品的文件大小和数量限制还需单独确认。</p>
+                    </div>
+                    <div class="path-section">
+                        <h3>Carbon 适合持续多阶段的工作</h3>
+                        <p>如果需要从清洗原始数据一路复现到撰写分析报告，可让 Carbon 先列出每个阶段的输入、验收条件和失败后的处理办法。每完成一阶段就保存输出和测试结果，便于追查偏差从哪一步开始。<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/" target="_blank" rel="noopener noreferrer">11 月 10 日的 Carbon 开放公告 ↗</a></p>
+                    </div>
+                    <div class="path-section">
+                        <h3>Argon 适合分析复杂依赖</h3>
+                        <p>同一套日期处理逻辑可能散落在导入、统计和绘图模块里。先让 Argon 按调用顺序梳理依赖，比较统一改动与逐步替换各自会影响哪些结果。Google 在<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/" target="_blank" rel="noopener noreferrer">10 月 13 日的 Argon 公告 ↗</a>中介绍了 Chrome 团队拆分旧代码的案例。</p>
+                    </div>
+                </section>
+                <section id="special">
+                    <h2>图片、录音和实时对话该用哪款？</h2>
+                    <ul class="channel-list">
+                        <li><strong>修改演示图片</strong>　<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener noreferrer">Nano Banana 3 ↗</a> 支持分离对象、拆分图层与透明背景。可指定只替换海报标题，保留原有光照与构图。包含数据的图表请用原始数据重新绘制。</li>
+                        <li><strong>整理录音</strong>　<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener noreferrer">Gemini Transcribe 1 ↗</a> 可处理最长 8 小时的录音，现场字幕可选 Transcribe Live 1。两款都支持最多 1,000 个自定义术语，可提前提供人名和专业词。</li>
+                        <li><strong>语音交流</strong>　12 月 16 日公布的 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" target="_blank" rel="noopener noreferrer">Gemini Live 1 与 Live Duplex 1 ↗</a> 适合实时对话。演示时想让助手边讲边观察屏幕并听取补充，可试全双工的 Duplex 1。需要实时翻译时可看 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener noreferrer">Gemini 4 Live Translate ↗</a>。</li>
+                        <li><strong>按条件筛选资料</strong>　<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener noreferrer">Gemini Decision 2 ↗</a> 为预设选项返回概率或评分。例如把“是否提供样本量”设为筛选条件，抽查模型打分与人工判断的一致程度。需要引述原文和解释时，再用通用模型复核。</li>
+                    </ul>
+                </section>
+                <section id="test">
+                    <h2>从 3.8 Flash 升级，怎么做对照测试？</h2>
+                    <p>Google 在 Hydrogen 公告中专门提到从 3.8 Flash 迁移的场景。可以从旧项目中挑出常见问题、容易出错的案例和一份材料不完整的样本。先写下正确答案，再用相同的文件、提示词和工具权限分别测试。</p>
+                    <div class="path-section">
+                        <h3>试试这条提示词</h3>
+                        <p>“对照报告正文与附表，按研究组列出入组人数、排除人数、最终样本量和来源位置。标明每个数字来自原文还是计算。缺少依据时写‘未提供’。如发现矛盾，列出冲突的两处原文并说明下一步检查什么。”</p>
+                        <h3>怎样判断值得切换？</h3>
+                        <p>逐条核对数字和出处，记录哪些缺失值被错误补全、多少条结果需要返工。开发项目还应比较输出格式、工具调用、完成时间和每个合格结果的费用。若原型号已不可用，可把以前保存的人工验收结果作为基准。</p>
+                    </div>
+                </section>
+                <section id="access">
+                    <h2>在应用里找不到对应型号怎么办？</h2>
+                    <p>先确认使用的是 Gemini 应用、Google AI Studio 还是第三方平台。以 Neon 为例，发布时 Google 在 Gemini 应用中面向 Pro 和 Ultra 订阅用户推出，Gemini API 则通过付费层提供。实际开放情况取决于产品、地区和账号。</p>
+                    <p>开发者可对照<a href="models.html#compare">模型 ID 表</a>检查项目可选型号。个人用户可查看<a href="gemini-use-in-china-2026.html">各入口的使用条件</a>。第三方平台展示的名称、工具和配额由平台单独说明。</p>
+                </section>
+                <nav class="article-bottom" aria-label="文章导航"><a href="gemini-guide.html">← 更多使用指南</a><a href="#top">返回顶部 ↑</a></nav>
+            </article>
+            <aside class="article-sidebar" aria-label="文章目录">
+                <nav class="toc"><h2>本页目录</h2><a href="#summary" aria-current="location">快速选型</a><a href="#general">四款通用模型</a><a href="#special">图片、语音与评分</a><a href="#test">升级对照测试</a><a href="#access">型号与使用条件</a></nav>
+                <div class="sidebar-note"><span>更多模型信息</span><p>按任务查看 Gemini 模型系列与使用参考。</p><a href="models.html">了解模型系列 ↗</a></div>
+            </aside>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col about"><div class="footer-logo">Gemini <span>AI</span></div><p>本站为非官方资讯站点，整理 Google Gemini 模型与使用指南。</p><p><a href="models.html" style="color: var(--primary-color);">Gemini 模型大全 &rarr;</a></p></div>
+                <div class="footer-col resources"><h4>官方资源</h4><ul><li><a href="https://deepmind.google/technologies/gemini/" target="_blank" rel="noopener noreferrer">Google DeepMind</a></li><li><a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Gemini 官网</a></li><li><a href="https://aistudio.google.com/" target="_blank" rel="noopener noreferrer">Google AI Studio</a></li></ul></div>
+                <div class="footer-col legal"><h4>法律条款</h4><ul><li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">隐私政策</a></li><li><a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer">服务条款</a></li><li><a href="privacy-policy.html">本站隐私政策</a></li></ul></div>
+            </div>
+            <div class="copyright">&copy; 2026 Gemini AI CN Info. All rights reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>

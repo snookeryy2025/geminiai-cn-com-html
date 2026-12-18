@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gemini 中文指南-Google Gemini 模型资料与使用参考</title>
+    <title>Gemini 中文指南 | Gemini 4 最新模型、科研应用与使用方法</title>
     <meta property="og:locale" content="zh_CN">
     <meta property="og:site_name" content="Gemini 中文指南">
-    <meta name="description" content="Gemini 中文指南，整理 Google Gemini 模型资料、官方文档、模型选择与使用参考，介绍 Pro、Flash、图片和语音模型的功能差异，并提供科研应用与 API 接入信息。">
+    <meta name="description" content="了解 Google Gemini 4 Hydrogen、Neon、Carbon 和 Argon，按科研、编程、图片和语音任务选择模型。查看 Nano Banana 3、Gemini Live 1、Live Duplex 1、转写与评分模型的用途、官方来源和 API 示例。">
     <meta name="keywords" content="Gemini 中文指南,Google Gemini,Gemini 使用参考,Gemini 使用教程,Gemini 模型对比,Gemini 科研,Gemini API">
     <meta name="author" content="Gemini 中文指南">
     <meta name="robots" content="index, follow">
@@ -14,13 +14,13 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://geminiai-cn.com/">
-    <meta property="og:title" content="Gemini 中文指南-Google Gemini 模型资料与使用参考">
-    <meta property="og:description" content="Gemini 中文指南，整理 Google Gemini 模型资料、官方文档、模型选择与使用参考，介绍 Pro、Flash、图片和语音模型的功能差异，并提供科研应用与 API 接入信息。">
+    <meta property="og:title" content="Gemini 中文指南 | Gemini 4 最新模型、科研应用与使用方法">
+    <meta property="og:description" content="了解 Google Gemini 4 Hydrogen、Neon、Carbon 和 Argon，按科研、编程、图片和语音任务选择模型。查看 Nano Banana 3、Gemini Live 1、Live Duplex 1、转写与评分模型的用途、官方来源和 API 示例。">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Gemini 中文指南-Google Gemini 模型资料与使用参考">
-    <meta name="twitter:description" content="Gemini 中文指南，整理 Google Gemini 模型资料、官方文档、模型选择与使用参考，介绍 Pro、Flash、图片和语音模型的功能差异，并提供科研应用与 API 接入信息。">
+    <meta name="twitter:title" content="Gemini 中文指南 | Gemini 4 最新模型、科研应用与使用方法">
+    <meta name="twitter:description" content="了解 Google Gemini 4 Hydrogen、Neon、Carbon 和 Argon，按科研、编程、图片和语音任务选择模型。查看 Nano Banana 3、Gemini Live 1、Live Duplex 1、转写与评分模型的用途、官方来源和 API 示例。">
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/home.css">
@@ -29,7 +29,7 @@
     <link rel="indexnow" href="https://geminiai-cn.com/24c2c525638b4e06b795732f0c7ce30a.txt">
     
     <!-- Structured Data -->
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Gemini 中文指南-Google Gemini 模型资料与使用参考", "url": "https://geminiai-cn.com/", "inLanguage": "zh-CN", "dateModified": "2026-09-25", "description": "Gemini 中文指南，整理 Google Gemini 模型资料、官方文档、模型选择与使用参考，介绍 Pro、Flash、图片和语音模型的功能差异，并提供科研应用与 API 接入信息。", "about": {"@type": "Thing", "name": "Google Gemini"}, "isPartOf": {"@type": "WebSite", "name": "Gemini 中文指南", "url": "https://geminiai-cn.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Gemini 中文指南 | Gemini 4 最新模型、科研应用与使用方法", "url": "https://geminiai-cn.com/", "inLanguage": "zh-CN", "dateModified": "2026-12-18", "description": "了解 Google Gemini 4 Hydrogen、Neon、Carbon 和 Argon，按科研、编程、图片和语音任务选择模型。查看 Nano Banana 3、Gemini Live 1、Live Duplex 1、转写与评分模型的用途、官方来源和 API 示例。", "about": {"@type": "Thing", "name": "Google Gemini"}, "isPartOf": {"@type": "WebSite", "name": "Gemini 中文指南", "url": "https://geminiai-cn.com/"}}</script>
     <script>
     var _hmt = _hmt || [];
     (function() {
@@ -50,7 +50,7 @@
                 <li><a href="#features">核心特性</a></li>
                 <li><a href="#applications">科研应用</a></li>
                 <li><a href="#developers">开发者</a></li>
-                <li><a href="#benchmarks">模型参数</a></li>
+                <li><a href="#benchmarks">用途对比</a></li>
                 <li><a href="#faq">常见问题</a></li>
                 <li><a href="privacy-policy.html">隐私政策</a></li>
                 <li><a href="gemini-guide.html" class="nav-cta-link">立即使用</a></li>
@@ -69,11 +69,11 @@
         <!-- Hero Section -->
         <section class="hero">
             <div class="container hero-content">
-                <span class="badge-new">官方资料核对 · 2026年9月20日</span>
-                <h1>Google Gemini <br><span>让科研与创造更进一步</span></h1>
-                <p class="hero-desc">以 Gemini 3.8 Flash 为通用起点，按任务选择推理、图片与语音模型。<br><strong>Gemini 模型特别适合科研工作人员</strong>，辅助文献阅读、数据分析和科研编程。</p>
+                <span class="badge-new">官方资料核对 · 2026 年 12 月 18 日</span>
+                <h1>Google Gemini 4<br><span>科研与编程怎么选模型？</span></h1>
+                <p class="hero-desc">日常编程先试 <strong>Hydrogen</strong>，对照论文、图表和实验数据可选 <strong>Neon</strong>。<br>需要规划长期项目或梳理复杂系统时，再比较 Carbon 和 Argon。</p>
                 <div class="hero-btns">
-                    <a href="#applications" class="btn btn-primary">探索科研应用</a>
+                    <a href="gemini-4-guide.html" class="btn btn-primary">阅读 Gemini 4 指南</a>
                     <a href="models.html#compare" class="btn btn-outline">对比模型</a>
                     <a href="gemini-guide.html" class="btn btn-cta">立即使用</a>
                 </div>
@@ -82,8 +82,8 @@
         </section>
 
         <div class="container" style="padding-top: 24px; padding-bottom: 24px;">
-            <a class="home-link" href="gemini-3-8-china-guide-2026.html">Gemini 3.8 模型资料与官方入口参考【2026年9月更新】 &rarr;</a>
-            <a class="home-link" href="gemini-use-in-china-2026.html">国内如何使用 Google Gemini：2026年7种可行方法完整指南 &rarr;</a>
+            <a class="home-link" href="gemini-3-8-china-guide-2026.html">从 Gemini 3.8 Flash 迁移到 Hydrogen &rarr;</a>
+            <p style="margin-top: 16px;"><a class="home-link" href="gemini-use-in-china-2026.html">国内如何使用 Google Gemini：2026年7种可行方法完整指南 &rarr;</a></p>
             <p style="margin-top: 16px;"><a href="gemini-3-1-3-8-flash-china-guide.html" style="color: var(--primary-color);">Gemini 3.1 与 Gemini 3.8 Flash 模型资料及使用参考 &rarr;</a></p>
             <p style="margin-top: 16px;"><a href="chatgpt-download-install-guide-2026.html" style="color: var(--primary-color);">ChatGPT 官方下载入口：Windows、Mac、iPhone、Android 安装指南 &rarr;</a></p>
         </div>
@@ -91,71 +91,71 @@
         <!-- Overview Section -->
         <section id="overview" class="section-overview">
             <div class="container">
-                <div class="section-header"><h2>认识最新的 Gemini 模型家族</h2><p>通用推理、轻量任务、图片创作与实时语音，各有合适的型号。</p></div>
+                <div class="section-header"><h2>Gemini 最新模型能做什么？</h2><p>从你手上的材料出发，先想清楚需要哪种结果。</p></div>
                 <div class="overview-grid">
-                    <div class="overview-card"><h3>推理与工具协作</h3><p>Gemini 3.8 Flash 与 3.1 Pro 支持思考和函数调用，可辅助拆解研究问题、编写代码，并接入检索与数据处理工具。</p></div>
-                    <div class="overview-card"><h3>多模态资料理解</h3><p>文本、图片、音频、视频和 PDF 都能成为分析材料。理解图像与生成图像是不同能力，图片创作请选 Nano Banana 系列。</p></div>
-                    <div class="overview-card"><h3>长上下文阅读</h3><p>3.8 Flash、3.1 Pro 与 3.5 Flash-Lite 的输入上限为 1,048,576 tokens，适合处理长文档和代码。实际还受文件、媒体及输出限制影响。</p></div>
+                    <div class="overview-card"><h3>分析一组论文</h3><p>让 Gemini 4 Neon 对照论文和补充表，列出每项结果的页码、样本量与统计口径。逐条核实引用，特别留意不同研究对同一指标的定义。</p></div>
+                    <div class="overview-card"><h3>整理一场访谈</h3><p>已有录音可用 Gemini Transcribe 1 生成带时间戳的文字，现场字幕可用 Transcribe Live 1。需要跨语言交谈时，了解 Gemini 4 Live Translate。</p></div>
+                    <div class="overview-card"><h3>筛选一批材料</h3><p>把纳入标准写成固定问题，交给 Gemini Decision 2 对每个选项打分。用已知答案校准阈值，再把难以判断的样本交给研究人员复核。</p></div>
                 </div>
             </div>
         </section>
 
         <!-- Models Section -->
         <section id="models" class="section-models"><div class="container">
-                <div class="section-header"><h2>当前值得了解的 Gemini 型号</h2><p>不同系列分别更新，不能把所有型号统一叫作“Gemini 3.8”。</p><a class="home-link" href="models.html">查看完整模型目录与版本状态 &rarr;</a></div>
+                <div class="section-header"><h2>Gemini 4 与图片、语音模型</h2><p>以下为 Google 在 2026 年 10 月至 12 月公布的代表型号。</p><a class="home-link" href="models.html">查看完整模型目录与版本状态 &rarr;</a></div>
                 <div class="models-comparison">
                     <article class="model-card pro">
-                        <div class="card-header"><h3>Gemini 3.8 Flash</h3><span class="tag">稳定版 · 通用</span></div>
-                        <p class="model-desc">面向软件工程、自主智能体和复杂工作流的最新 Flash 型号。</p>
-                        <ul><li><strong>适用场景：</strong>文献整理、科研代码、多步工具调用。</li><li><strong>使用提示：</strong>支持多模态输入、文本输出、结构化输出及搜索接地。</li></ul>
-                        <a class="home-link" href="models.html#gemini-3.8-flash">了解型号与官方资料 &rarr;</a>
+                        <div class="card-header"><h3>Gemini 4 Hydrogen</h3><span class="tag">日常编程</span></div>
+                        <p class="model-desc">在已有项目中定位错误、修改代码，再结合测试结果继续调整。</p>
+                        <ul><li><strong>适用场景</strong> · 修复报错、补测试、整理文献</li><li><strong>使用提示</strong> · 先提供最小复现步骤，要求只改与报错相关的文件。</li></ul>
+                        <a class="home-link" href="models.html#gemini-4-hydrogen">了解型号与官方资料 &rarr;</a>
                     </article>
                     <article class="model-card pro">
-                        <div class="card-header"><h3>Gemini 3.1 Pro</h3><span class="tag">预览版 · 推理</span></div>
-                        <p class="model-desc">面向复杂问题求解、软件工程与精确工具使用的 Pro 型号。</p>
-                        <ul><li><strong>适用场景：</strong>复杂推理、方法比较、代码审查。</li><li><strong>使用提示：</strong>API ID 为 gemini-3.1-pro-preview，当前仍是预览版。</li></ul>
-                        <a class="home-link" href="models.html#gemini-3.1-pro-preview">了解型号与官方资料 &rarr;</a>
+                        <div class="card-header"><h3>Gemini 4 Neon</h3><span class="tag">综合分析</span></div>
+                        <p class="model-desc">将论文、表格和图表放在一起，核查数据与正文结论是否一致。</p>
+                        <ul><li><strong>适用场景</strong> · 跨文件分析、代码审查、科研推理</li><li><strong>使用提示</strong> · 要求逐条列出证据，缺少数据的地方标明“待核对”。</li></ul>
+                        <a class="home-link" href="models.html#gemini-4-neon">了解型号与官方资料 &rarr;</a>
                     </article>
                     <article class="model-card pro">
-                        <div class="card-header"><h3>Gemini 3.5 Flash-Lite</h3><span class="tag">稳定版 · 轻量</span></div>
-                        <p class="model-desc">为高调用量、低延迟和成本敏感的应用设计。</p>
-                        <ul><li><strong>适用场景：</strong>批量分类、信息提取、文本翻译。</li><li><strong>使用提示：</strong>支持多模态输入与文本输出，适合边界明确的重复任务。</li></ul>
-                        <a class="home-link" href="models.html#gemini-3.5-flash-lite">了解型号与官方资料 &rarr;</a>
+                        <div class="card-header"><h3>Gemini 4 Carbon</h3><span class="tag">长期项目</span></div>
+                        <p class="model-desc">把复杂的研究或工程目标拆成多个阶段，跟踪每一步的结果。</p>
+                        <ul><li><strong>适用场景</strong> · 多阶段项目、科学推理、复杂工程</li><li><strong>使用提示</strong> · 在执行下一步前检查假设、进度和未解决的问题。</li></ul>
+                        <a class="home-link" href="models.html#gemini-4-carbon">了解型号与官方资料 &rarr;</a>
                     </article>
                     <article class="model-card pro">
-                        <div class="card-header"><h3>Nano Banana 2</h3><span class="tag">稳定版 · 图片</span></div>
-                        <p class="model-desc">Gemini 3.1 Flash Image 的图片生成与编辑型号。</p>
-                        <ul><li><strong>适用场景：</strong>概念示意图、演示配图、视觉创意。</li><li><strong>使用提示：</strong>API ID 为 gemini-3.1-flash-image；科研数据图应由真实数据绘制。</li></ul>
-                        <a class="home-link" href="models.html#gemini-3.1-flash-image">了解型号与官方资料 &rarr;</a>
+                        <div class="card-header"><h3>Gemini 4 Argon</h3><span class="tag">复杂推理</span></div>
+                        <p class="model-desc">梳理大型项目中模块之间的关系，比较不同方案的代价。</p>
+                        <ul><li><strong>适用场景</strong> · 架构评审、模块拆分、技术方案比较</li><li><strong>使用提示</strong> · 让模型给出依赖清单和需要补测的边界条件。</li></ul>
+                        <a class="home-link" href="models.html#gemini-4-argon">了解型号与官方资料 &rarr;</a>
                     </article>
                     <article class="model-card pro">
-                        <div class="card-header"><h3>Gemini 3.8 Live</h3><span class="tag">稳定版 · 语音</span></div>
-                        <p class="model-desc">面向低延迟实时语音交互，支持音频流式传输和异步函数调用。</p>
-                        <ul><li><strong>适用场景：</strong>语音助理、交互演示、实时对话。</li><li><strong>使用提示：</strong>通过 Live API 接入；更复杂的背景推理可评估 Extended Thinking 变体。</li></ul>
-                        <a class="home-link" href="models.html#gemini-3.8-live">了解型号与官方资料 &rarr;</a>
+                        <div class="card-header"><h3>Nano Banana 3</h3><span class="tag">图片编辑</span></div>
+                        <p class="model-desc">分离对象、拆分图层，或为演示素材生成透明背景。</p>
+                        <ul><li><strong>适用场景</strong> · 修改海报、替换文字、制作透明底素材</li><li><strong>使用提示</strong> · 写明哪些区域保持原样。科研图表应由实际数据绘制。</li></ul>
+                        <a class="home-link" href="models.html#nano-banana-3">了解型号与官方资料 &rarr;</a>
                     </article>
                     <article class="model-card pro">
-                        <div class="card-header"><h3>Gemini Embedding 2</h3><span class="tag">稳定版 · 检索</span></div>
-                        <p class="model-desc">将文本、图片、音频、视频和 PDF 映射到统一向量空间。</p>
-                        <ul><li><strong>适用场景：</strong>文献知识库、多模态检索、RAG。</li><li><strong>使用提示：</strong>API ID 为 gemini-embedding-2，输出为向量而不是聊天回答。</li></ul>
-                        <a class="home-link" href="models.html#gemini-embedding-2">了解型号与官方资料 &rarr;</a>
+                        <div class="card-header"><h3>Gemini Live Duplex 1</h3><span class="tag">实时音视频</span></div>
+                        <p class="model-desc">模型可以一边讲解，一边听取你的补充并观察共享画面。</p>
+                        <ul><li><strong>适用场景</strong> · 边画边讲、演示反馈、实时协作</li><li><strong>使用提示</strong> · 日常语音助手也可选 Gemini Live 1，录音转文字请选 Transcribe。</li></ul>
+                        <a class="home-link" href="models.html#gemini-live-duplex-1">了解型号与官方资料 &rarr;</a>
                     </article>
                 </div>
             </div></section>
 
         <!-- Detailed Features -->
         <section id="features" class="section-features"><div class="container">
-                <div class="feature-row"><div class="feature-text"><h2>把问题拆开，让工具参与</h2><p>Gemini 3.8 Flash 支持函数调用、代码执行和搜索接地。开发者可以把模型接入检索、数据处理与计算流程，让它辅助完成多步任务。</p><p>例如先检索论文，再提取研究方法，最后生成对比表。任务是否可靠完成，仍取决于工具配置、输入材料与结果验证。</p><a class="home-link" href="https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash" target="_blank" rel="noopener noreferrer">查看 3.8 Flash 能力说明 &rarr;</a></div><div class="feature-visual"><img src="images/agentic-workflow.svg" width="800" height="600" loading="lazy" alt="本站绘制的任务拆解、工具调用与反馈流程示意图"></div></div>
-                <div class="feature-row reverse"><div class="feature-text"><h2>一起理解文字、图像与文档</h2><p>把论文正文、图表和补充材料放进同一个问题中，借助多模态理解梳理研究结论、比较实验设置，并找出需要继续查证的细节。</p><p>3.8 Flash 和 3.1 Pro 主要输出文本；需要生成与编辑图片时选择 Nano Banana 2 或 Nano Banana Pro，需要视频创作时了解 Gemini Omni Flash。</p><a class="home-link" href="models.html">按输入输出选择模型 &rarr;</a></div><div class="feature-visual"><img src="images/multimodal-io.svg" width="800" height="600" loading="lazy" alt="本站绘制的 Gemini 3.8 Flash 文本、图片、音频和视频输入示意图"></div></div>
+                <div class="feature-row"><div class="feature-text"><h2>把问题拆开，让工具参与</h2><p>Gemini 4 Hydrogen 可以在接入工具后搜索项目文件、修改脚本、运行测试。开发者可以限定它能访问的目录和允许执行的操作。</p><p>例如先复现一个数据清洗错误，再修正缺失值处理逻辑，最后核对修改前后的结果。任务是否可靠完成，仍取决于工具配置、输入材料与结果验证。</p><a class="home-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/" target="_blank" rel="noopener noreferrer">查看 Hydrogen 发布说明 &rarr;</a></div><div class="feature-visual"><img src="images/agentic-workflow.svg" width="800" height="600" loading="lazy" alt="本站绘制的任务拆解、工具调用与反馈流程示意图"></div></div>
+                <div class="feature-row reverse"><div class="feature-text"><h2>一起理解文字、图像与文档</h2><p>把论文正文、图表和补充材料放进同一个问题中，借助多模态理解梳理研究结论、比较实验设置，并找出需要继续查证的细节。</p><p>例如用 Gemini 4 Neon 对照图注与原始表格，检查单位和分组。需要改动演示配图时，可用 Nano Banana 3 单独调整背景或文字。</p><a class="home-link" href="models.html">按输入输出选择模型 &rarr;</a></div><div class="feature-visual"><img src="images/multimodal-io.svg" width="800" height="600" loading="lazy" alt="本站绘制的 Gemini 4 Neon 文本、图片、音频和视频输入示意图"></div></div>
             </div></section>
 
         <!-- Applications Section -->
         <section id="applications" class="section-applications"><div class="container">
                 <div class="section-header"><h2>Gemini 模型特别适合科研工作人员</h2><p>把文献阅读、数据整理和科研编程中的重复工作交给 AI 辅助，让更多时间留给问题本身。</p></div>
                 <div class="applications-grid">
-                    <article class="app-card"><h3>文献阅读与研究综述</h3><p>辅助阅读长篇 PDF、解释术语、提取研究问题与方法，并整理不同论文的样本、指标和局限。要求回答对应到原文页码或段落，再逐项核对引用。</p><a class="home-link" href="models.html#gemini-3.8-flash">选型：3.8 Flash / 3.1 Pro &rarr;</a></article>
-                    <article class="app-card"><h3>数据分析与科研编程</h3><p>辅助编写 Python / R 数据清洗脚本、排查报错、解释统计方法，并根据真实数据生成绘图代码。用实际运行结果验证单位、假设和计算过程。</p><a class="home-link" href="models.html#gemini-3.1-pro-preview">选型：3.1 Pro / 3.8 Flash &rarr;</a></article>
-                    <article class="app-card"><h3>研究资料与知识库</h3><p>用 Embedding 2 为论文、图像和音视频建立检索索引；再由通用模型依据检索结果回答问题。适合团队资料整理、方法查找与跨模态检索。</p><a class="home-link" href="models.html#gemini-embedding-2">选型：Embedding 2 + Flash &rarr;</a></article>
+                    <article class="app-card"><h3>文献阅读与研究综述</h3><p>辅助阅读长篇 PDF、解释术语、提取研究问题与方法，并整理不同论文的样本、指标和局限。要求回答对应到原文页码或段落，再逐项核对引用。</p><a class="home-link" href="models.html#gemini-4-neon">了解 Gemini 4 Neon &rarr;</a></article>
+                    <article class="app-card"><h3>数据分析与科研编程</h3><p>辅助编写 Python / R 数据清洗脚本、排查报错、解释统计方法，并根据真实数据生成绘图代码。用实际运行结果验证单位、假设和计算过程。</p><a class="home-link" href="models.html#gemini-4-hydrogen">了解 Gemini 4 Hydrogen &rarr;</a></article>
+                    <article class="app-card"><h3>研究资料与知识库</h3><p>用 Embedding 2 为论文、图像和音视频建立检索索引；再由通用模型依据检索结果回答问题。适合团队资料整理、方法查找与跨模态检索。</p><a class="home-link" href="models.html#gemini-embedding-2">了解 Embedding 2 &rarr;</a></article>
                 </div>
                 <p class="home-note">科研选型建议基于模型的文档理解、代码与检索能力。模型输出可作为研究辅助，论文引用、实验结论和统计结果仍需由研究人员核验。</p>
             </div></section>
@@ -181,7 +181,7 @@ from google import genai
 
 client = genai.Client()
 interaction = client.interactions.create(
-    model="gemini-3.8-flash",
+    model="gemini-4-hydrogen",
     input="请设计一份文献比较表模板，包含研究问题、"
              "方法、样本、指标、局限与待核验引用。"
 )
@@ -189,7 +189,7 @@ print(interaction.output_text)</code></pre>
                     </div>
                     <div class="dev-text">
                         <h3>从真实型号开始接入</h3>
-                        <p>示例调用 Gemini 3.8 Flash 的文本生成功能。文献处理需另外提供原文或文件；联网检索、代码执行与函数调用需要按文档配置相应工具。API 权限、额度和费用以账户与官方说明为准。</p>
+                        <p>示例调用 Gemini 4 Hydrogen 的文本生成功能。文献处理需另外提供原文或文件；联网检索、代码执行与函数调用需要按文档配置相应工具。API 权限、额度和费用以账户与官方说明为准。</p>
                         <a href="https://ai.google.dev/gemini-api/docs/text-generation" target="_blank" rel="noopener noreferrer" class="btn btn-primary">查看 API 文档</a>
                     </div>
                 </div>
@@ -198,19 +198,21 @@ print(interaction.output_text)</code></pre>
 
         <!-- Benchmarks -->
         <section id="benchmarks" class="section-benchmarks"><div class="container">
-                <div class="section-header"><h2>用官方规格做模型比较</h2><p>先比较输入输出与版本状态，再用真实科研任务测试质量、延迟和费用。</p></div>
-                <div class="benchmark-table-wrapper" role="region" aria-label="模型参数表，可横向滚动" tabindex="0"><table class="benchmark-table">
-                    <caption>常用型号参数，资料核对于 2026-09-20</caption>
-                    <thead><tr><th scope="col">模型</th><th scope="col">状态</th><th scope="col">输入上限</th><th scope="col">输出上限 / 维度</th></tr></thead>
+                <div class="section-header"><h2>按输入和结果对比模型</h2><p>同一份录音，生成文字记录和实时参与讨论需要不同的模型。</p></div>
+                <div class="benchmark-table-wrapper" role="region" aria-label="模型用途对比表，可横向滚动" tabindex="0"><table class="benchmark-table">
+                    <caption>2026 年 Google 发布记录与使用示例</caption>
+                    <thead><tr><th scope="col">模型</th><th scope="col">公告日期</th><th scope="col">提供的材料</th><th scope="col">预期结果</th></tr></thead>
                     <tbody>
-                        <tr><th scope="row"><a href="models.html#gemini-3.8-flash">Gemini 3.8 Flash</a></th><td>稳定版</td><td>1,048,576 tokens</td><td>65,536 tokens</td></tr>
-                        <tr><th scope="row"><a href="models.html#gemini-3.1-pro-preview">Gemini 3.1 Pro</a></th><td>预览版</td><td>1,048,576 tokens</td><td>65,536 tokens</td></tr>
-                        <tr><th scope="row"><a href="models.html#gemini-3.5-flash-lite">Gemini 3.5 Flash-Lite</a></th><td>稳定版</td><td>1,048,576 tokens</td><td>65,536 tokens</td></tr>
-                        <tr><th scope="row"><a href="models.html#gemini-3.8-live">Gemini 3.8 Live</a></th><td>稳定版</td><td>131,072 tokens</td><td>65,536 tokens</td></tr>
-                        <tr><th scope="row"><a href="models.html#gemini-embedding-2">Gemini Embedding 2</a></th><td>稳定版</td><td>8,192 tokens</td><td>128 至 3,072 维</td></tr>
+                        <tr><th scope="row"><a href="models.html#gemini-4-hydrogen">Gemini 4 Hydrogen</a></th><td>11 月 12 日</td><td>脚本和报错日志</td><td>修复方案与测试代码</td></tr>
+                        <tr><th scope="row"><a href="models.html#gemini-4-neon">Gemini 4 Neon</a></th><td>11 月 18 日</td><td>论文与数据表</td><td>附证据的对照表</td></tr>
+                        <tr><th scope="row"><a href="models.html#nano-banana-3">Nano Banana 3</a></th><td>12 月 8 日</td><td>图片与修改要求</td><td>局部编辑后的图片</td></tr>
+                        <tr><th scope="row"><a href="models.html#gemini-transcribe-1">Gemini Transcribe 1</a></th><td>12 月 10 日</td><td>最长 8 小时的录音</td><td>带时间戳的文字</td></tr>
+                        <tr><th scope="row"><a href="models.html#gemini-decision-2">Gemini Decision 2</a></th><td>12 月 15 日</td><td>材料与固定问题</td><td>选项概率或评分</td></tr>
+                        <tr><th scope="row"><a href="models.html#gemini-live-1">Gemini Live 1</a></th><td>12 月 16 日</td><td>实时语音</td><td>语音回应</td></tr>
+                        <tr><th scope="row"><a href="models.html#gemini-live-duplex-1">Gemini Live Duplex 1</a></th><td>12 月 16 日</td><td>实时音视频</td><td>可在说话时接收补充信息的语音回应</td></tr>
                     </tbody>
                 </table></div>
-                <p class="home-note">Token 不等同于字数。文件、音视频与会话有独立限制；Embedding 输出为向量。<a class="home-link" href="models.html#compare">查看完整说明与官方来源 &rarr;</a></p>
+                <p class="home-note">公告日期与各地区、各产品的实际开放时间可能不同。<a class="home-link" href="models.html#compare">查看通用型号对比和旧版参数 &rarr;</a></p>
             </div></section>
 
         <!-- Testimonials Section -->
@@ -226,8 +228,8 @@ print(interaction.output_text)</code></pre>
         <!-- FAQ Section for SEO -->
         <section id="faq" class="section-faq"><div class="container">
                 <div class="section-header"><h2>关于 Gemini 与科研应用的常见问题</h2></div><div class="faq-list">
-                    <article class="faq-item"><h3>现在最新的 Gemini 模型是什么？</h3><p>截至 2026 年 9 月 20 日，官方目录中的最新通用 Flash 型号为 Gemini 3.8 Flash，实时语音系列为 Gemini 3.8 Live。Pro、Flash-Lite、Image 和 Embedding 分别迭代，不能用单一版本号概括整个家族。</p></article>
-                    <article class="faq-item"><h3>科研人员该选 Flash 还是 Pro？</h3><p>文献整理、常规科研代码与工具流程可先评估 3.8 Flash；复杂推理、方法比较和代码审查可对比 3.1 Pro 预览版。批量分类、翻译和简单信息提取可尝试 3.5 Flash-Lite，用自己的任务集比较质量与成本。</p></article>
+                    <article class="faq-item"><h3>现在最新的 Gemini 模型是什么？</h3><p>截至 2026 年 12 月 18 日，Google 最近公布的通用型号是 11 月 18 日发布的 Gemini 4 Neon。12 月 16 日发布的 Gemini Live 1 和 Live Duplex 1 专注实时音视频对话。图片编辑可看 12 月 8 日发布的 Nano Banana 3。</p></article>
+                    <article class="faq-item"><h3>已有 3.8 Flash 项目需要升级吗？</h3><p>可以先在一组已知答案的任务上对照测试 Hydrogen，比较正确率、响应时间与费用。复杂分析再加入 Neon。<a href="gemini-4-guide.html#test" class="home-link">查看对照测试步骤</a></p></article>
                     <article class="faq-item"><h3>Gemini 能直接生成可靠的论文引用吗？</h3><p>不要把模型生成的引文直接当作已核验来源。优先提供原始论文或配置检索工具，要求返回出处，再核对标题、作者、DOI、页码与结论。论文摘要和实验数据也应回到原文检查。</p></article>
                     <article class="faq-item"><h3>如何开始使用 Gemini？</h3><p>普通用户可通过 Gemini App 查看当前账户可用的功能；开发者可在 Google AI Studio 获取 API 密钥，并参考官方文档接入。App 中的模式、订阅与 API 型号不是同一个概念，访问范围取决于地区与账户。</p></article>
                     <article class="faq-item"><h3>最新 Gemini 模型都免费吗？</h3><p>不是。不同模型的免费层级、速率限制和收费方式不同，图片、语音、视频也有独立计费口径。稳定版或预览版表示版本状态，不代表是否免费；实际费用请查看官方价格页。</p></article>
@@ -235,7 +237,7 @@ print(interaction.output_text)</code></pre>
                     <article class="faq-item"><h3>Gemini 官方网页版和 API 有什么区别？</h3><p>官方网页版更适合直接对话、上传资料和个人体验；API 面向开发者，需要在 Google AI Studio 或相关开发平台中配置密钥，并按接口文档处理模型、额度和费用。网页版的订阅、功能入口与 API 权限不是同一个概念。</p></article>
                     <article class="faq-item"><h3>使用 Gemini 分析 PDF 前要注意什么？</h3><p>先确认文件来源、分享权限和隐私要求，再上传论文、报告或合同。可以要求模型按章节、页码或原文段落给出依据；涉及关键数据、引用和实验结论时，仍应回到 PDF 原文逐项核对。</p></article>
                 </div>
-                <p class="home-note">资料来源：<a class="home-link" href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener noreferrer">官方模型目录</a> · <a class="home-link" href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer">API 价格与数据使用说明</a> · <a class="home-link" href="https://ai.google.dev/gemini-api/docs/deprecations" target="_blank" rel="noopener noreferrer">型号生命周期</a>。能力介绍按官方资料整理，科研应用与提示词为本站建议。</p>
+                <p class="home-note">资料来源 · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener noreferrer">Gemini 4 Neon ↗</a> · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" target="_blank" rel="noopener noreferrer">Gemini Live 1 系列 ↗</a> · <a class="home-link" href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener noreferrer">官方模型目录</a> · <a class="home-link" href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer">API 价格与数据使用说明</a> · <a class="home-link" href="https://ai.google.dev/gemini-api/docs/deprecations" target="_blank" rel="noopener noreferrer">型号生命周期</a>。能力介绍按官方资料整理，科研应用与提示词为本站建议。</p>
             </div></section>
     </main>
 
